@@ -1,6 +1,5 @@
-# Aryan-Hule
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=220&section=header&text=Aryan%20Hule&fontSize=55&fontColor=ffffff&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=55&descSize=18" width="100%" alt="Aryan Hule" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=220&section=header&text=Aryan%20Hule&fontSize=55&fontColor=ffffff&fontAlignY=32&desc=Curious%20today%2C%20better%20tomorrow&descAlignY=55&descSize=18" width="100%" alt="Aryan Hule" />
 </p>
 
 <p align="center">
